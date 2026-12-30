@@ -1,0 +1,14 @@
+# Data (too large for GitHub; download from the sources in README)
+data/
+*.parquet
+*.duckdb
+duckdb_tmp/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Mac
+.DS_Store
