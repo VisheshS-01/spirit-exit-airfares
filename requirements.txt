@@ -1,0 +1,10 @@
+duckdb
+pandas
+numpy
+pyarrow
+statsmodels
+pyfixest
+scikit-learn
+matplotlib
+graphviz
+jupyter
